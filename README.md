@@ -83,9 +83,28 @@ Busco oportunidades, projetos e conexões que me permitam crescer tecnicamente, 
 ## <a name="️-github-analytics"></a>⚙️ <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulos/github-analytics-escuro.svg"><img src="assets/titulos/github-analytics-claro.svg" alt="GitHub Analytics" width="198" height="30"></picture>
 
 <p align="center">
-  <img align="top" height="195" alt="Estatísticas do GitHub de Lcsf-dev" src="https://github-stats-extended.vercel.app/api?username=Lcsf-dev&amp;show_icons=true&amp;theme=github_dark&amp;include_all_commits=true&amp;custom_title=GitHub%20Stats&amp;card_width=450" />
-  <img align="top" height="195" alt="Linguagens de Lcsf-dev por volume de código" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lcsf-dev&amp;layout=compact&amp;theme=github_dark&amp;custom_title=Technologies&amp;langs_count=8&amp;card_width=320" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics/estatisticas-escuro.svg">
+    <img align="top" alt="Estatísticas do GitHub de Lcsf-dev" src="assets/analytics/estatisticas-claro.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics/tecnologias-escuro.svg">
+    <img align="top" alt="Linguagens de Lcsf-dev por volume de código" src="assets/analytics/tecnologias-claro.svg">
+  </picture>
 </p>
+
+<details>
+<summary>Como funciona o GitHub Analytics</summary>
+
+- **Escopo** — A API do GitHub lista todos os repositórios de minha propriedade, públicos e privados, inclusive forks, arquivados e vazios. As consultas usam paginação e só os totais são publicados.
+- **Commits** — O contador percorre o histórico de todas as branches atuais. Cada SHA entra uma única vez, mesmo em branches ou repositórios diferentes. Merges e automações entram no total. Commits inacessíveis pelas branches atuais ficam de fora.
+- **Autoria** — Bots identificados pelo GitHub, pela marca `[bot]` ou pela lista opcional de automações são separados primeiro. A autoria pessoal usa a conta vinculada ao autor do commit ou, se não houver vínculo, um e-mail configurado. Os demais incluem colaboradores e autores sem identificação. O painel publica como `github-actions[bot]`. Uma automação com identidade humana sem marcação pode exigir configuração.
+- **Projetos** — Pull requests e issues contam todos os estados e autores, em categorias separadas. Estrelas são a soma atual dos repositórios.
+- **Linguagens** — Cada percentual usa os bytes da linguagem divididos pelo total informado pelo GitHub para as branches padrão. Acima de oito linguagens, as sete maiores aparecem individualmente e as restantes formam “Outras”. Os centésimos são distribuídos pelos maiores restos para fechar 100%.
+- **Configuração** — Em `Settings → Secrets and variables → Actions`, crie `ANALYTICS_TOKEN` com um token fine-grained do proprietário, opção **All repositories** e leitura de **Contents**, **Metadata**, **Issues** e **Pull requests**. Renove antes de expirar. Opcionalmente, use `EMAILS_AUTORIA` para e-mails vinculados e `AUTORES_AUTOMATICOS` para logins ou e-mails de automações, separados por vírgula. A escrita usa apenas o `GITHUB_TOKEN` do perfil.
+- **Atualização** — Diariamente às 04h43 UTC ou em [Actions → Atualizar GitHub Analytics](https://github.com/Lcsf-dev/Lcsf-dev/actions/workflows/analytics.yml) → **Run workflow** na `main`. A data dos cards usa UTC. Se a coleta falhar ou não houver acesso aos projetos privados, os últimos cards são mantidos.
+
+</details>
 
 ## <a name="-minhas-contribuições"></a>🐍 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulos/minhas-contribuicoes-escuro.svg"><img src="assets/titulos/minhas-contribuicoes-claro.svg" alt="Minhas contribuições" width="250" height="30"></picture>
 
