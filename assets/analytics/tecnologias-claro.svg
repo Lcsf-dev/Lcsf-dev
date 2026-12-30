@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="195" role="img" viewBox="0 0 320 195" font-family="Segoe UI,Helvetica,Arial,sans-serif">
   <title>Technologies</title>
-  <desc>TypeScript 35,50%, JavaScript 20,11%, Visual Basic .NET 12,69%, HTML 11,50%, CSS 7,06%, Visual Basic 6.0 5,02%, Java 2,37%, Outras 5,75%</desc>
+  <desc>TypeScript 35,34%, JavaScript 20,01%, Visual Basic .NET 12,64%, HTML 11,44%, CSS 7,03%, Visual Basic 6.0 5,00%, Java 2,36%, Outras 6,18%</desc>
   <rect x=".5" y=".5" rx="10" width="319" height="194" fill="#ffffff" stroke="#d1d9e0" />
   <path transform="translate(18 16)" d="M5 4L1 9L5 14 M13 4L17 9L13 14 M11 2L7 16" stroke="#245B8A" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
   <text x="44" y="31" fill="#245B8A" font-size="18" font-weight="600" text-anchor="start">Technologies</text>
@@ -9,37 +9,37 @@
     <rect x="18" y="48" width="284" height="10" rx="5" />
   </clipPath>
   <g clip-path="url(#barra)">
-    <rect x="18.0000" y="48" width="100.8090" height="10" fill="#3178c6" />
-    <rect x="118.8090" y="48" width="57.0993" height="10" fill="#f1e05a" />
-    <rect x="175.9083" y="48" width="36.0490" height="10" fill="#945db7" />
-    <rect x="211.9573" y="48" width="32.6541" height="10" fill="#e34c26" />
-    <rect x="244.6114" y="48" width="20.0603" height="10" fill="#663399" />
-    <rect x="264.6717" y="48" width="14.2663" height="10" fill="#2c6353" />
-    <rect x="278.9381" y="48" width="6.7225" height="10" fill="#b07219" />
-    <rect x="285.6605" y="48" width="16.3395" height="10" fill="#8294ab" />
+    <rect x="18.0000" y="48" width="100.3561" height="10" fill="#3178c6" />
+    <rect x="118.3561" y="48" width="56.8427" height="10" fill="#f1e05a" />
+    <rect x="175.1988" y="48" width="35.8871" height="10" fill="#945db7" />
+    <rect x="211.0859" y="48" width="32.5074" height="10" fill="#e34c26" />
+    <rect x="243.5933" y="48" width="19.9702" height="10" fill="#663399" />
+    <rect x="263.5634" y="48" width="14.2022" height="10" fill="#2c6353" />
+    <rect x="277.7657" y="48" width="6.6923" height="10" fill="#b07219" />
+    <rect x="284.4579" y="48" width="17.5421" height="10" fill="#8294ab" />
   </g>
   <circle cx="22" cy="81" r="4.5" fill="#3178c6" stroke="#52606d" stroke-width=".5" />
   <text x="31" y="85" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">TypeScript</text>
-  <text x="153" y="85" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">35,50%</text>
+  <text x="153" y="85" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">35,34%</text>
   <circle cx="171" cy="81" r="4.5" fill="#f1e05a" stroke="#52606d" stroke-width=".5" />
   <text x="180" y="85" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">JavaScript</text>
-  <text x="302" y="85" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">20,11%</text>
+  <text x="302" y="85" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">20,01%</text>
   <circle cx="22" cy="111" r="4.5" fill="#945db7" stroke="#52606d" stroke-width=".5" />
   <text x="31" y="115" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">VB.NET</text>
-  <text x="153" y="115" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">12,69%</text>
+  <text x="153" y="115" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">12,64%</text>
   <circle cx="171" cy="111" r="4.5" fill="#e34c26" stroke="#52606d" stroke-width=".5" />
   <text x="180" y="115" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">HTML</text>
-  <text x="302" y="115" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">11,50%</text>
+  <text x="302" y="115" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">11,44%</text>
   <circle cx="22" cy="141" r="4.5" fill="#663399" stroke="#52606d" stroke-width=".5" />
   <text x="31" y="145" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">CSS</text>
-  <text x="153" y="145" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">7,06%</text>
+  <text x="153" y="145" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">7,03%</text>
   <circle cx="171" cy="141" r="4.5" fill="#2c6353" stroke="#52606d" stroke-width=".5" />
   <text x="180" y="145" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">VB 6.0</text>
-  <text x="302" y="145" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">5,02%</text>
+  <text x="302" y="145" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">5,00%</text>
   <circle cx="22" cy="171" r="4.5" fill="#b07219" stroke="#52606d" stroke-width=".5" />
   <text x="31" y="175" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">Java</text>
-  <text x="153" y="175" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">2,37%</text>
+  <text x="153" y="175" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">2,36%</text>
   <circle cx="171" cy="171" r="4.5" fill="#8294ab" stroke="#52606d" stroke-width=".5" />
   <text x="180" y="175" fill="#1f2328" font-size="12" font-weight="400" text-anchor="start">Outras</text>
-  <text x="302" y="175" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">5,75%</text>
+  <text x="302" y="175" fill="#52606d" font-size="11.5" font-weight="600" text-anchor="end">6,18%</text>
 </svg>
