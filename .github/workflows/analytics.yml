@@ -1,0 +1,53 @@
+name: Atualizar GitHub Analytics
+
+on:
+  schedule:
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analytics-perfil
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.repository == 'Lcsf-dev/Lcsf-dev' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Obter perfil
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validar o contador
+        run: python3 -B -m unittest discover -s testes -p 'teste_*.py'
+
+      - name: Coletar e gerar cartões
+        id: gerar
+        env:
+          GH_TOKEN: ${{ secrets.ANALYTICS_TOKEN }}
+          EMAILS_AUTORIA: ${{ secrets.EMAILS_AUTORIA }}
+          AUTORES_AUTOMATICOS: ${{ secrets.AUTORES_AUTOMATICOS }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::Configure ANALYTICS_TOKEN. Os cartões existentes foram preservados."
+            exit 0
+          fi
+          python3 -B scripts/atualizar.py
+          echo "prontos=true" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar somente os quatro SVGs no perfil
+        if: steps.gerar.outputs.prontos == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- assets/analytics/{estatisticas,tecnologias}-{claro,escuro}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Atualiza os cartões do GitHub Analytics"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
